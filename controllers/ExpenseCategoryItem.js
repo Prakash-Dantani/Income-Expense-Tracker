@@ -13,7 +13,7 @@ module.exports.index = async(req, res) => {
 
 module.exports.store = async (req, res) => {
     // validation
-    let error = expenseItemsValidation(req.body, _.pick['name', 'expense_category']);
+    let error = expenseItemsValidation(_.pick(req.body, ['name', 'expense_category']));
     if(error) return res.status(400).send({data:req.body, message:error});
 
     // Check already exist Expense category 
