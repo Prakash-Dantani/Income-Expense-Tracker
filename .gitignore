@@ -4,3 +4,4 @@ logs/
 .env
 .dist
 .vercel
+.config.env.txt
